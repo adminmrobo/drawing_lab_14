@@ -1,0 +1,92 @@
+{
+ "series": "구조 먼저 그리기 연구실 14 · 몸 부품 편",
+ "date": "2026-12-12",
+ "covers": {
+  "cover_index": {
+   "file": "cover_index.webp",
+   "page": "index.html",
+   "part": "목차 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_01": {
+   "file": "cover_01.webp",
+   "page": "01_hand.html",
+   "part": "1부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_02": {
+   "file": "cover_02.webp",
+   "page": "02_foot.html",
+   "part": "2부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_03": {
+   "file": "cover_03.webp",
+   "page": "03_limb.html",
+   "part": "3부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_04": {
+   "file": "cover_04.webp",
+   "page": "04_ratio.html",
+   "part": "4부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_05": {
+   "file": "cover_05.webp",
+   "page": "05_atari.html",
+   "part": "5부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_06": {
+   "file": "cover_06.webp",
+   "page": "06_pose.html",
+   "part": "6부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_07": {
+   "file": "cover_07.webp",
+   "page": "07_camera.html",
+   "part": "7부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_08": {
+   "file": "cover_08.webp",
+   "page": "08_cloth.html",
+   "part": "8부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_09": {
+   "file": "cover_09.webp",
+   "page": "09_body_ai.html",
+   "part": "9부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_10": {
+   "file": "cover_10.webp",
+   "page": "10_failure_lab.html",
+   "part": "10부 표지",
+   "style": "pixel",
+   "status": "pending"
+  },
+  "cover_11": {
+   "file": "cover_11.webp",
+   "page": "practice/index.html",
+   "part": "11부 표지",
+   "style": "pixel",
+   "status": "pending"
+  }
+ },
+ "total_images": 154,
+ "received": 0
+}

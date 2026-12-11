@@ -1,0 +1,155 @@
+저장 이름,페이지,쓰는 곳,화풍,요청문 파일,그림 설명
+cover_index.webp,index.html,목차 표지,pixel,C01_covers_A,부품 공방에서 손·발·팔다리를 조립해 캐릭터를 완성하는 연구원들 — 픽셀풍 표지
+cover_01.webp,01_hand.html,1부 표지,pixel,C01_covers_A,부품 공방 개업 · 장갑 틀에 손을 맞춰 보는 하루와 손가락 막대를 든 주판봇 — 픽셀풍 표지
+cover_02.webp,02_foot.html,2부 표지,pixel,C01_covers_A,신발 가게가 된 공방 · 스니커를 신어 보는 모아와 납작한 신발을 든 주판봇 — 픽셀풍 표지
+cover_03.webp,03_limb.html,3부 표지,pixel,C01_covers_A,부품 공방 뼈대 작업대 · 팔을 들어 보이는 박사와 원통을 쌓는 주판봇 — 픽셀풍 표지
+cover_04.webp,04_ratio.html,4부 표지,pixel,C01_covers_A,부품 공방 신장 측정 · 머리 모형을 쌓아 키를 재는 시아와 꼬마 인형을 든 주판봇 — 픽셀풍 표지
+cover_05.webp,05_atari.html,5부 표지,pixel,C01_covers_A,부품 공방 조립대 · 관절 인형 네 개를 늘어놓고 팔을 들어 보이는 하루 — 픽셀풍 표지
+cover_06.webp,06_pose.html,6부 표지,pixel,C01_covers_B,부품 공방 포즈 촬영 · S자로 서 있는 시아와 차렷 마네킹 옆의 주판봇 — 픽셀풍 표지
+cover_07.webp,07_camera.html,7부 표지,pixel,C01_covers_B,부품 공방 촬영 스튜디오 · 카메라 앞에서 손을 내미는 모아와 큰 손 모형을 든 주판봇 — 픽셀풍 표지
+cover_08.webp,08_cloth.html,8부 표지,pixel,C01_covers_B,부품 공방 피팅룸 · 앞치마를 펼쳐 보이는 모아와 주름 선을 그은 천을 든 주판봇 — 픽셀풍 표지
+cover_09.webp,09_body_ai.html,9부 표지,pixel,C01_covers_B,부품 공방 주문서 책상 · 여섯 조각 주문서를 쓰는 연구원들과 'cool pose' 쪽지를 든 주판봇 — 픽셀풍 표지
+cover_10.webp,10_failure_lab.html,10부 표지,pixel,C01_covers_B,부품 공방 수리 책상 · 실패작 여덟 장 앞의 주판봇과 다섯 줄 점검표를 든 초파리 — 픽셀풍 표지
+cover_11.webp,practice/index.html,11부 표지,pixel,C01_covers_B,부품 공방 연습대 · 실전 연습장 — 픽셀풍 표지
+s1_1_mitten.webp,01_hand.html,1부 본문,anime,P01_1_steps,"하루의 손 세 장 — 미톤 덩어리로 잡은 손, 손가락을 나눈 손, 손가락이 너무 긴 손"
+s1_2_joint.webp,01_hand.html,1부 본문,anime,P01_1_steps,"하루의 손 두 장 — 손등 위에 산 모양과 아치로 이은 관절 줄, 옆에서 본 굽힌 손가락"
+s1_3_fist.webp,01_hand.html,1부 본문,anime,P01_1_steps,"하루의 주먹 세 장 — 관절이 곧게 줄 선 딱딱한 주먹, 엄지를 바깥으로 둔 부드러운 주먹, 엄지로 감싼 단단한 주먹"
+s1_4_hold.webp,01_hand.html,1부 본문,anime,P01_1_steps,"하루가 머그컵을 드는 세 가지 — 네 손가락을 모두 넣어 털털하게, 두 손가락과 새끼 받침으로 단정하게, 두 손으로 감싸 따뜻하게"
+m1_1a.webp,01_hand.html,1부 직접 만들기 1 A,anime,P01_2_make,하루 — 손가락이 손바닥과 비슷한 길이로 자연스럽게 편 손
+m1_1b.webp,01_hand.html,1부 직접 만들기 1 B,anime,P01_2_make,하루 — 'beautiful hands' 낱말만 넣어 만든 손
+m1_2a.webp,01_hand.html,1부 직접 만들기 2 A,anime,P01_2_make,하루 — 두 손가락을 손잡이에 넣고 새끼로 받쳐 머그컵을 단정하게 든 상반신
+m1_2b.webp,01_hand.html,1부 직접 만들기 2 B,anime,P01_2_make,하루 — 'holding a mug'만 넣어 만든 상반신
+d1_1a.webp,01_hand.html,1부 연습 1 a,anime,P01_3_drill,하루 — 엄지가 손목 가까이에서 나와 손바닥이 넓게 보이는 손
+d1_1b.webp,01_hand.html,1부 연습 1 b,anime,P01_3_drill,하루 — 엄지가 검지 바로 옆에서 나온 듯 좁게 붙은 손
+d1_2a.webp,01_hand.html,1부 연습 2 a,anime,P01_3_drill,하루 — 엄지로 검지를 감싼 단단한 주먹
+d1_2b.webp,01_hand.html,1부 연습 2 b,anime,P01_3_drill,하루 — 엄지를 바깥으로 둔 가볍게 쥔 주먹
+d1_3a.webp,01_hand.html,1부 연습 3 a,anime,P01_3_drill,하루 — 두 손으로 머그컵을 감싸 든 상반신
+d1_3b.webp,01_hand.html,1부 연습 3 b,anime,P01_3_drill,하루 — 네 손가락을 손잡이에 모두 넣어 든 상반신
+s2_1_foot.webp,02_foot.html,2부 본문,anime,P02_1_steps,"모아의 발 두 장 — 평평하게 그린 발, 발목 아치와 발등 곡선으로 입체를 잡은 발"
+s2_2_ankle.webp,02_foot.html,2부 본문,anime,P02_1_steps,"모아의 발목 정면 두 장 — 복사뼈가 같은 높이인 평평한 발목, 안쪽이 높고 바깥이 낮은 발목"
+s2_3_shoe.webp,02_foot.html,2부 본문,anime,P02_1_steps,"모아가 신은 신발 세 켤레 — 하이테크 스니커, 로우테크 스니커, 낮은 힐, 모두 옆모습"
+s2_4_ground.webp,02_foot.html,2부 본문,anime,P02_1_steps,"모아의 전신 두 장 — 뒤꿈치가 떠서 떠 보이는 모습, 뒤꿈치와 앞볼이 땅을 밟고 접지 그림자가 있는 모습"
+m2_1a.webp,02_foot.html,2부 직접 만들기 1 A,anime,P02_2_make,모아 — 밑창이 두껍고 앞코가 살짝 들린 스니커를 신고 바닥을 밟은 발
+m2_1b.webp,02_foot.html,2부 직접 만들기 1 B,anime,P02_2_make,모아 — 'sneakers'만 넣어 만든 발
+m2_2a.webp,02_foot.html,2부 직접 만들기 2 A,anime,P02_2_make,모아 — 두 발이 바닥을 단단히 밟고 신발 밑에 접지 그림자가 있는 전신
+m2_2b.webp,02_foot.html,2부 직접 만들기 2 B,anime,P02_2_make,모아 — 같은 포즈에서 뒤꿈치가 들리고 그림자가 없어 떠 보이는 전신
+d2_1a.webp,02_foot.html,2부 연습 1 a,anime,P02_3_drill,"모아 — 발목 아치와 발등 곡선이 있는 맨발(실내, 앉은 자세)"
+d2_1b.webp,02_foot.html,2부 연습 1 b,anime,P02_3_drill,모아 — 발등이 평평한 맨발
+d2_2a.webp,02_foot.html,2부 연습 2 a,anime,P02_3_drill,모아 — 밑창이 두꺼운 하이테크 스니커
+d2_2b.webp,02_foot.html,2부 연습 2 b,anime,P02_3_drill,모아 — 발끝으로 기운 낮은 힐
+d2_3a.webp,02_foot.html,2부 연습 3 a,anime,P02_3_drill,모아 — 앞발 뒤꿈치가 땅에 닿는 걸음
+d2_3b.webp,02_foot.html,2부 연습 3 b,anime,P02_3_drill,모아 — 뒷발 발끝으로 땅을 차고 나가는 걸음
+s3_1_ratio.webp,03_limb.html,3부 본문,anime,P03_1_steps,"박사의 팔과 다리 마디를 점으로 표시한 전신 두 장 — 위팔이 긴 어색한 몸, 위아래 마디가 같은 몸"
+s3_2_bone.webp,03_limb.html,3부 본문,anime,P03_1_steps,"박사의 아래팔 두 장 — 손바닥이 앞을 향한 팔, 손등이 앞을 향해 비틀린 팔(뼈를 옅게 비춘 그림)"
+s3_3_muscle.webp,03_limb.html,3부 본문,anime,P03_1_steps,"박사의 상반신 세 장 — 보통 체격, 근육이 늘어 덩어리가 커진 체격, 관절까지 굵어져 통나무 같은 체격(실패 예)"
+s3_4_torso.webp,03_limb.html,3부 본문,anime,P03_1_steps,"박사의 상반신 두 장 — 직사각형 몸통에 닫힌 근육선, 육각형 몸통에 열린 선으로 그린 몸(셔츠 차림)"
+m3_1a.webp,03_limb.html,3부 직접 만들기 1 A,anime,P03_2_make,"박사 — 팔을 굽혀 손을 어깨 앞에 둔, 위팔과 아래팔이 같은 길이인 상반신"
+m3_1b.webp,03_limb.html,3부 직접 만들기 1 B,anime,P03_2_make,박사 — 'long arms'만 넣어 만든 상반신
+m3_2a.webp,03_limb.html,3부 직접 만들기 2 A,anime,P03_2_make,박사 — 셔츠 소매를 걷어 위팔·아래팔 근육이 또렷하고 손목은 가는 상반신
+m3_2b.webp,03_limb.html,3부 직접 만들기 2 B,anime,P03_2_make,박사 — 'muscular'만 넣어 만든 상반신
+d3_1a.webp,03_limb.html,3부 연습 1 a,anime,P03_3_drill,박사 — 손바닥을 앞으로 내민 팔
+d3_1b.webp,03_limb.html,3부 연습 1 b,anime,P03_3_drill,박사 — 손등을 앞으로 돌린 팔
+d3_2a.webp,03_limb.html,3부 연습 2 a,anime,P03_3_drill,"박사 — 보통 체격, 소매를 걷은 상반신"
+d3_2b.webp,03_limb.html,3부 연습 2 b,anime,P03_3_drill,박사 — 근육 덩어리가 커졌지만 손목은 가는 상반신
+d3_3a.webp,03_limb.html,3부 연습 3 a,anime,P03_3_drill,박사 — 근육 윤곽선을 모두 진하게 이은 상반신(반소매)
+d3_3b.webp,03_limb.html,3부 연습 3 b,anime,P03_3_drill,박사 — 빛 쪽 선을 군데군데 끊은 상반신(반소매)
+s4_1_heads.webp,04_ratio.html,4부 본문,anime,P04_1_steps,"시아의 전신 세 장 — 5.5등신, 6.5등신, 7.5등신, 머리 높이 가로줄과 가운데 가랑이 표시"
+s4_2_sex.webp,04_ratio.html,4부 본문,anime,P04_1_steps,같은 6.5등신의 시아와 박사 실루엣 두 장 — 어깨와 골반의 너비 차이를 선으로 표시
+s4_3_chibi.webp,04_ratio.html,4부 본문,anime,P04_1_steps,"시아의 꼬마 세 장 — 2등신, 3등신, 4등신, 모두 같은 옷과 흑발(성인 캐릭터를 줄인 디자인)"
+s4_4_chibiface.webp,04_ratio.html,4부 본문,anime,P04_1_steps,"꼬마 시아의 얼굴 세 장 — 부품이 머리 절반 아래인 보통 얼굴, 더 아래로 모인 둥근 얼굴, 눈과 입이 멀어 길어 보이는 얼굴(실패 예)"
+m4_1a.webp,04_ratio.html,4부 직접 만들기 1 A,anime,P04_2_make,"시아 — 약 7등신, 가랑이가 키의 절반에 있는 전신"
+m4_1b.webp,04_ratio.html,4부 직접 만들기 1 B,anime,P04_2_make,시아 — 'tall'만 넣어 만든 전신
+m4_2a.webp,04_ratio.html,4부 직접 만들기 2 A,anime,P04_2_make,"꼬마 시아 — 2.5등신, 흑발과 메이드 드레스를 그대로 둔 성인 캐릭터의 축소 디자인"
+m4_2b.webp,04_ratio.html,4부 직접 만들기 2 B,anime,P04_2_make,꼬마 시아 — 'chibi'만 넣어 만든 그림
+d4_1a.webp,04_ratio.html,4부 연습 1 a,anime,P04_3_drill,시아 — 약 6등신 전신
+d4_1b.webp,04_ratio.html,4부 연습 1 b,anime,P04_3_drill,시아 — 약 7.5등신 전신
+d4_2a.webp,04_ratio.html,4부 연습 2 a,anime,P04_3_drill,박사 — 어깨가 넓고 골반이 좁은 전신
+d4_2b.webp,04_ratio.html,4부 연습 2 b,anime,P04_3_drill,박사 — 어깨가 좁고 골반과 비슷한 전신
+d4_3a.webp,04_ratio.html,4부 연습 3 a,anime,P04_3_drill,꼬마 모아 — 부품을 아래로 모은 둥근 얼굴(성인 캐릭터의 축소)
+d4_3b.webp,04_ratio.html,4부 연습 3 b,anime,P04_3_drill,꼬마 모아 — 부품이 위에 있고 눈과 입이 먼 얼굴
+s5_1_chart.webp,05_atari.html,5부 본문,anime,P05_1_steps,하루가 화이트보드 앞에서 네 가지 밑그림 인형(밸런스·박스·자유·뼈대)을 가리키는 장면
+s5_2_types.webp,05_atari.html,5부 본문,anime,P05_1_steps,"같은 포즈의 하루를 네 가지 밑그림으로 그린 네 장 — 밸런스형, 박스형, 자유형, 뼈대형"
+s5_3_arm.webp,05_atari.html,5부 본문,anime,P05_1_steps,"하루가 팔을 드는 세 장 — 옆으로 60°, 90°, 머리 위 170°로 들어 어깨가 따라 올라간 모습"
+s5_4_leg.webp,05_atari.html,5부 본문,anime,P05_1_steps,"하루의 다리 동작 세 장 — 옆으로 조금 벌린 선 자세, 무릎을 굽혀 앞으로 든 다리, 계단을 오르는 모습"
+m5_1a.webp,05_atari.html,5부 직접 만들기 1 A,anime,P05_2_make,하루 — 두 팔을 머리 위로 들고 어깨가 귀 쪽으로 자연스럽게 올라간 전신
+m5_1b.webp,05_atari.html,5부 직접 만들기 1 B,anime,P05_2_make,하루 — 팔만 머리 위로 들고 어깨는 그대로인 전신
+m5_2a.webp,05_atari.html,5부 직접 만들기 2 A,anime,P05_2_make,하루 — 계단을 오르며 무릎을 굽혀 다리를 들고 상체를 살짝 숙인 전신
+m5_2b.webp,05_atari.html,5부 직접 만들기 2 B,anime,P05_2_make,하루 — 다리만 높이 든 전신
+d5_1a.webp,05_atari.html,5부 연습 1 a,anime,P05_3_drill,하루 — 손을 카메라 쪽으로 내밀어 앞뒤가 읽히는 전신
+d5_1b.webp,05_atari.html,5부 연습 1 b,anime,P05_3_drill,하루 — 'reaching pose'만 넣은 전신
+d5_2a.webp,05_atari.html,5부 연습 2 a,anime,P05_3_drill,하루 — 한 팔을 옆으로 수평까지 든 전신
+d5_2b.webp,05_atari.html,5부 연습 2 b,anime,P05_3_drill,하루 — 한 팔을 머리 위로 든 전신
+d5_3a.webp,05_atari.html,5부 연습 3 a,anime,P05_3_drill,하루 — 다리를 조금 벌리고 선 전신
+d5_3b.webp,05_atari.html,5부 연습 3 b,anime,P05_3_drill,하루 — 다리를 넓게 벌리고 무릎을 굽혀 버틴 전신
+s6_1_s.webp,06_pose.html,6부 본문,anime,P06_1_steps,"시아의 전신 세 장 — 곧은 차렷 자세, 편안하게 휜 자세, S자로 흐르는 자세"
+s6_2_contra.webp,06_pose.html,6부 본문,anime,P06_1_steps,"시아의 전신 두 장 — 어깨와 골반이 같은 쪽으로 기운 어색한 자세, 반대로 기운 콘트라포스토(선 표시)"
+s6_3_inout.webp,06_pose.html,6부 본문,anime,P06_1_steps,"시아의 전신 세 장 — 팔다리를 바깥으로 편 당당한 자세, 안쪽으로 모은 얌전한 자세, 힘이 빠진 여유 있는 자세"
+s6_4_sit.webp,06_pose.html,6부 본문,anime,P06_1_steps,"모아가 의자에 앉은 세 장 — 단정하게 앉은 직사각형, 다리를 꼬고 팔을 등받이에 건 역삼각형, 무릎을 안은 삼각형"
+m6_1a.webp,06_pose.html,6부 직접 만들기 1 A,anime,P06_2_make,시아 — 왼 다리에 무게를 싣고 어깨선과 골반선이 반대로 기운 전신
+m6_1b.webp,06_pose.html,6부 직접 만들기 1 B,anime,P06_2_make,시아 — 'contrapposto'만 넣어 만든 전신
+m6_2a.webp,06_pose.html,6부 직접 만들기 2 A,anime,P06_2_make,시아 — 팔다리를 안쪽으로 모으고 손을 앞에 가볍게 모은 얌전한 전신
+m6_2b.webp,06_pose.html,6부 직접 만들기 2 B,anime,P06_2_make,시아 — 팔다리를 바깥으로 활짝 편 당당한 전신
+d6_1a.webp,06_pose.html,6부 연습 1 a,anime,P06_3_drill,시아 — 곧은 축으로 선 차렷 자세
+d6_1b.webp,06_pose.html,6부 연습 1 b,anime,P06_3_drill,시아 — S자로 흐르는 축의 자세
+d6_2a.webp,06_pose.html,6부 연습 2 a,anime,P06_3_drill,모아 — 다리를 꼬고 팔을 등받이에 건 자신 있는 앉은 자세
+d6_2b.webp,06_pose.html,6부 연습 2 b,anime,P06_3_drill,모아 — 의자에서 무릎을 안은 아담한 앉은 자세
+d6_3a.webp,06_pose.html,6부 연습 3 a,anime,P06_3_drill,시아 — 무게 실은 쪽(골반이 올라간 쪽) 허리에 손을 댄 전신
+d6_3b.webp,06_pose.html,6부 연습 3 b,anime,P06_3_drill,시아 — 골반이 내려간 쪽 허리에 손을 댄 전신
+s7_1_lens.webp,07_camera.html,7부 본문,anime,P07_1_steps,"손을 카메라 쪽으로 내민 모아 두 장 — 망원처럼 손과 얼굴이 비슷한 크기, 광각처럼 손이 크게 보이는 모습"
+s7_2_fov.webp,07_camera.html,7부 본문,anime,P07_1_steps,"같은 자리에 선 모아 두 장 — 넓은 화각으로 연구실이 넓게 보이는 모습, 좁은 화각으로 배경이 흐리고 차분한 모습"
+s7_3_thirds.webp,07_camera.html,7부 본문,anime,P07_1_steps,"가로 화면에 모아를 놓은 두 장 — 한가운데에 둔 모습, 눈을 오른쪽 위 교점에 둔 모습(얇은 격자 표시)"
+s7_4_tri.webp,07_camera.html,7부 본문,anime,P07_1_steps,"모아가 등장하는 네 가지 구도 — 삼각 구도로 선 모습, 역삼각 구도로 팔을 든 모습, 황금비 나선을 따른 모습, 하루와 대칭으로 마주 선 모습"
+m7_1a.webp,07_camera.html,7부 직접 만들기 1 A,anime,P07_2_make,모아 — 광각 렌즈로 손을 카메라 쪽으로 내밀어 손이 크게 다가온 상반신
+m7_1b.webp,07_camera.html,7부 직접 만들기 1 B,anime,P07_2_make,모아 — 'big hand'만 넣어 만든 상반신
+m7_2a.webp,07_camera.html,7부 직접 만들기 2 A,anime,P07_2_make,모아 — 가로 화면에서 눈이 오른쪽 위 교점에 오도록 놓인 상반신
+m7_2b.webp,07_camera.html,7부 직접 만들기 2 B,anime,P07_2_make,모아 — 자리를 적지 않아 한가운데에 놓인 상반신
+d7_1a.webp,07_camera.html,7부 연습 1 a,anime,P07_3_drill,모아 — 망원으로 평평하게 담은 손을 내민 상반신
+d7_1b.webp,07_camera.html,7부 연습 1 b,anime,P07_3_drill,모아 — 광각으로 손이 크게 다가온 상반신
+d7_2a.webp,07_camera.html,7부 연습 2 a,anime,P07_3_drill,모아 — 다리를 벌리고 손을 모은 안정된 삼각 구도의 전신
+d7_2b.webp,07_camera.html,7부 연습 2 b,anime,P07_3_drill,모아 — 두 팔을 위로 넓게 벌린 역삼각 구도의 전신
+d7_3a.webp,07_camera.html,7부 연습 3 a,anime,P07_3_drill,모아 — 연구실이 넓게 들어온 넓은 화각의 전신
+d7_3b.webp,07_camera.html,7부 연습 3 b,anime,P07_3_drill,모아 — 배경이 좁고 흐린 좁은 화각의 전신
+s8_1_fold.webp,08_cloth.html,8부 본문,anime,P08_1_steps,"모아의 상반신 두 장 — 팔을 내려 소매가 늘어진 카디건, 팔을 들어 겨드랑이에서 당김 주름이 생긴 카디건"
+s8_2_skirt.webp,08_cloth.html,8부 본문,anime,P08_1_steps,"시아의 드레스 두 장 — 밑단이 둥근 원으로 평면적인 모습, 바람에 밑단이 8자로 펼쳐진 모습"
+s8_3_frill.webp,08_cloth.html,8부 본문,anime,P08_1_steps,"모아의 앞치마 프릴 확대 두 장 — 아랫선이 뾰족한 딱딱한 프릴, 아랫선까지 둥근 푹신한 원 프릴"
+s8_4_props.webp,08_cloth.html,8부 본문,anime,P08_1_steps,"소품 세 장 — 고개를 돌린 박사의 청록 사각 안경, 캡을 쓴 하루의 옆얼굴, 배낭을 멘 시아의 뒷모습"
+m8_1a.webp,08_cloth.html,8부 직접 만들기 1 A,anime,P08_2_make,모아 — 팔을 들어 카디건 겨드랑이에서 허리로 당김 주름이 생긴 상반신
+m8_1b.webp,08_cloth.html,8부 직접 만들기 1 B,anime,P08_2_make,모아 — 'wrinkles'만 넣어 만든 상반신
+m8_2a.webp,08_cloth.html,8부 직접 만들기 2 A,anime,P08_2_make,시아 — 바람에 드레스 밑단이 8자로 펼쳐지고 앞치마 끈이 같은 쪽으로 날리는 전신
+m8_2b.webp,08_cloth.html,8부 직접 만들기 2 B,anime,P08_2_make,시아 — 'windy'만 넣어 만든 전신
+d8_1a.webp,08_cloth.html,8부 연습 1 a,anime,P08_3_drill,모아 — 넓은 소매가 팔꿈치에서 U자로 늘어진 상반신
+d8_1b.webp,08_cloth.html,8부 연습 1 b,anime,P08_3_drill,모아 — 팔을 들어 소매와 옆구리에 곧은 당김 주름이 생긴 상반신
+d8_2a.webp,08_cloth.html,8부 연습 2 a,anime,P08_3_drill,모아 — 원 프릴로 푹신하게 부푼 앞치마 끝
+d8_2b.webp,08_cloth.html,8부 연습 2 b,anime,P08_3_drill,모아 — 개더 프릴로 잘게 모인 앞치마 끝
+d8_3a.webp,08_cloth.html,8부 연습 3 a,anime,P08_3_drill,박사 — 정면을 본 얼굴과 청록 사각 안경
+d8_3b.webp,08_cloth.html,8부 연습 3 b,anime,P08_3_drill,"박사 — 35° 돌린 얼굴, 먼 렌즈가 좁아진 안경"
+s9_1_order.webp,09_body_ai.html,9부 본문,anime,P09_1_steps,"모아의 전신 두 장 — 'cool pose'만 넣어 차렷에 가까운 모습, 여섯 조각을 채워 콘트라포스토로 머그컵을 든 모습"
+s9_2_hand.webp,09_body_ai.html,9부 본문,anime,P09_1_steps,"하루가 머그컵을 든 손 확대 두 장 — 손가락이 엉킨 실패 손, 두 손가락과 새끼 받침으로 바르게 쥔 손"
+s9_3_lens.webp,09_body_ai.html,9부 본문,anime,P09_1_steps,"모아가 손을 카메라 쪽으로 내민 두 장 — 렌즈 낱말 없이 평평한 모습, 광각 24mm로 손이 크게 다가온 모습"
+s9_4_sheet.webp,09_body_ai.html,9부 본문,anime,P09_1_steps,"하루의 포즈 시트 8장 — 정면 기준, 콘트라포스토, 손을 내밈, 앉기, 걷기, 팔을 듦, 뒤돌아봄, 머그컵 들기(모두 번 두 개와 남색 줄 그대로)"
+m9_1a.webp,09_body_ai.html,9부 직접 만들기 1 A,anime,P09_2_make,"모아 — 여섯 조각 문장으로 만든 전신(7등신, 콘트라포스토, 머그컵, 스니커, 50mm, 카디건과 앞치마)"
+m9_1b.webp,09_body_ai.html,9부 직접 만들기 1 B,anime,P09_2_make,모아 — 'cool pose'만 넣어 만든 전신
+m9_2a.webp,09_body_ai.html,9부 직접 만들기 2 A,anime,P09_2_make,하루 — 번 두 개와 앞머리 가운데 남색 줄을 지킨 콘트라포스토 전신
+m9_2b.webp,09_body_ai.html,9부 직접 만들기 2 B,anime,P09_2_make,하루 — 고정값을 적지 않고 이름만 넣어 만든 전신
+d9_1a.webp,09_body_ai.html,9부 연습 1 a,anime,P09_3_drill,시아 — 비율 조각만 넣은 전신
+d9_1b.webp,09_body_ai.html,9부 연습 1 b,anime,P09_3_drill,시아 — 비율과 포즈 조각을 넣은 전신
+d9_2a.webp,09_body_ai.html,9부 연습 2 a,anime,P09_3_drill,하루 — 머그컵을 든 전신(손이 작게 보임)
+d9_2b.webp,09_body_ai.html,9부 연습 2 b,anime,P09_3_drill,하루 — 머그컵을 든 상반신(손이 크게 보임)
+d9_3a.webp,09_body_ai.html,9부 연습 3 a,anime,P09_3_drill,모아 — 기준 그림을 첨부해 만든 걷는 포즈
+d9_3b.webp,09_body_ai.html,9부 연습 3 b,anime,P09_3_drill,모아 — 참고 그림 없이 문장만으로 만든 걷는 포즈
+f1_fail.webp,10_failure_lab.html,10부 실패 f1,anime,P10_fails_A,모아 — 머리가 크고 가랑이가 몸의 가운데보다 한참 아래에 있어 다리가 짧은 전신(의도적 실패)
+f1_fixed.webp,10_failure_lab.html,10부 고친 그림 f1,anime,P10_fails_A,"모아 — 약 7등신, 가랑이가 키의 절반에 있는 성인 전신"
+f2_fail.webp,10_failure_lab.html,10부 실패 f2,anime,P10_fails_A,하루 — 머그컵을 든 손의 손가락이 엉키고 여섯 개처럼 보이는 상반신(의도적 실패)
+f2_fixed.webp,10_failure_lab.html,10부 고친 그림 f2,anime,P10_fails_A,하루 — 두 손가락을 손잡이에 넣고 새끼로 받친 손으로 머그컵을 든 상반신
+f3_fail.webp,10_failure_lab.html,10부 실패 f3,anime,P10_fails_B,시아 — 뒤꿈치가 들리고 접지 그림자가 없어 바닥에서 떠 보이는 전신(의도적 실패)
+f3_fixed.webp,10_failure_lab.html,10부 고친 그림 f3,anime,P10_fails_B,시아 — 두 발이 바닥을 단단히 밟고 신발 밑에 짧은 접지 그림자가 있는 전신
+f4_fail.webp,10_failure_lab.html,10부 실패 f4,anime,P10_fails_B,시아 — 어깨선과 골반선이 같은 쪽으로 기울어 몸 전체가 넘어질 듯한 전신(의도적 실패)
+f4_fixed.webp,10_failure_lab.html,10부 고친 그림 f4,anime,P10_fails_B,시아 — 왼 다리에 무게를 싣고 어깨선과 골반선이 반대로 기운 콘트라포스토 전신
+f5_fail.webp,10_failure_lab.html,10부 실패 f5,anime,P10_fails_C,모아 — 손을 앞으로 내밀었지만 손과 얼굴이 같은 크기로 평평한 상반신(의도적 실패)
+f5_fixed.webp,10_failure_lab.html,10부 고친 그림 f5,anime,P10_fails_C,모아 — 광각으로 손이 카메라 앞에 크게 다가오고 얼굴은 자연스러운 상반신
+f6_fail.webp,10_failure_lab.html,10부 실패 f6,anime,P10_fails_C,박사 — 고개는 35° 돌렸는데 안경이 정면 모양 그대로 붙은 상반신(의도적 실패)
+f6_fixed.webp,10_failure_lab.html,10부 고친 그림 f6,anime,P10_fails_C,박사 — 고개를 돌린 만큼 먼 렌즈가 좁아지고 안경다리가 보이는 청록 사각 안경
+f7_fail.webp,10_failure_lab.html,10부 실패 f7,anime,P10_fails_D,모아 — 흰 리본이 오른쪽 귀 위(보는 사람의 왼쪽)에 달린 상반신(의도적 실패)
+f7_fixed.webp,10_failure_lab.html,10부 고친 그림 f7,anime,P10_fails_D,모아 — 흰 리본이 왼쪽 귀 위(보는 사람의 오른쪽)에 달린 상반신
+f8_fail.webp,10_failure_lab.html,10부 실패 f8,anime,P10_fails_D,"하루 — 머리가 크고 다리가 짧고 볼이 둥글어 설정보다 어려 보이는 전신(의도적 실패, 일상복)"
+f8_fixed.webp,10_failure_lab.html,10부 고친 그림 f8,anime,P10_fails_D,"하루 — 약 7등신 성인 비율, 다리가 길고 얼굴이 갸름한 20대 연구 조수의 전신"
