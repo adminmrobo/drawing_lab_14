@@ -10,9 +10,11 @@
 Illustration, wide 16:9.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
 Match the attached reference images exactly (face shape, hair, colors, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described.
-Layout: two panels side by side, same size and same framing, same lighting.
-Character: Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled maid headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron. Body and pose: bare feet resting on a rug, side view. Left: flat foot like a paper cutout (failure example); right: foot with an ankle arch and rounded instep, toes grouped
-Keep identity, outfit and framing identical across panels; change only what is described.
+Layout: two LARGE CLOSE-UP panels of ONLY the bare right foot and ankle seen from the inner side, from mid-shin down; the foot fills each panel.
+Character: Moa (adult intern in her twenties, ash-beige wavy hair, white frilled headband, ONE white ribbon over her LEFT ear = viewer's right), camel cardigan, white apron, barefoot on a soft rug (only her lower leg and foot visible).
+Left panel (failure example): the foot drawn completely flat like a paper cutout, no arch under the foot, flat top line, toes as five separate sticks.
+Right panel: clear ankle arch, a high rounded instep line, a visible arch under the foot, toes grouped with the big toe separated.
+Make the difference in the top line and arch obvious.
 Plain off-white studio background, soft even front light.
 Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall unless a chibi deformation is requested), correct hands with five fingers, no school uniform, not resembling any real person or famous anime character.
 ```
@@ -25,9 +27,10 @@ Content rating: below adult content (no sexual content). No text, no letters, no
 Illustration, wide 16:9.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
 Match the attached reference images exactly (face shape, hair, colors, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described.
-Layout: two panels side by side, same size and same framing, same lighting.
-Character: Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled maid headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron. Body and pose: front view of the ankle and foot. Left: both ankle bones at the same height (failure example); right: inner ankle bone higher than the outer one
-Keep identity, outfit and framing identical across panels; change only what is described.
+Layout: two LARGE CLOSE-UP panels of ONLY the right ankle and foot seen exactly from the front, from mid-shin down.
+Character: Moa (adult intern in her twenties, ash-beige wavy hair, white frilled headband, ONE white ribbon over her LEFT ear = viewer's right), camel cardigan, white apron, white socks rolled down, barefoot-looking ankle (only the lower leg visible).
+Left panel (failure example): the two ankle bumps at exactly the same height, the ankle looks like a straight pillar.
+Right panel: the INNER ankle bump (big-toe side) clearly HIGHER than the OUTER ankle bump (little-toe side); a thin pale-pink line connects the two bumps and slants down toward the outside.
 Plain off-white studio background, soft even front light.
 Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall unless a chibi deformation is requested), correct hands with five fingers, no school uniform, not resembling any real person or famous anime character.
 ```

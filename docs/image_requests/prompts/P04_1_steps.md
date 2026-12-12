@@ -41,9 +41,12 @@ Content rating: below adult content (no sexual content). No text, no letters, no
 Illustration, wide 16:9.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
 Match the attached reference images exactly (face shape, hair, colors, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described.
-Layout: three panels side by side, same size and same framing, same lighting.
-Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes, small silver earrings), wearing charcoal-black long-sleeved maid dress, large gray bow at the collar, long white frilled apron. Body and pose: chibi deformation of the adult character (same outfit, jet-black hair, no headdress): left 2 heads tall, middle 3 heads tall, right 4 heads tall
-Keep identity, outfit and framing identical across panels; change only what is described.
+Layout: three panels side by side, each a FULL-BODY CHIBI figure of the same character, all three drawn as super-deformed chibi.
+Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes), charcoal-black maid dress with long white frilled apron. These are chibi deformations of an ADULT character (her age setting stays in her twenties).
+Panel 1: chibi exactly 2 heads tall (head as big as the whole body below it).
+Panel 2: chibi exactly 3 heads tall.
+Panel 3: chibi exactly 4 heads tall, posing with one hand raised.
+All three keep the same black maid dress, white apron and jet-black hair. Do NOT draw any normal-proportion figure.
 Plain off-white studio background, soft even front light.
 Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall unless a chibi deformation is requested), correct hands with five fingers, no school uniform, not resembling any real person or famous anime character.
 ```
@@ -56,9 +59,12 @@ Content rating: below adult content (no sexual content). No text, no letters, no
 Illustration, wide 16:9.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
 Match the attached reference images exactly (face shape, hair, colors, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described.
-Layout: three panels side by side, same size and same framing, same lighting.
-Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes, small silver earrings), wearing charcoal-black long-sleeved maid dress, large gray bow at the collar, long white frilled apron. Body and pose: chibi head close-ups: left features at the middle of the head; middle features placed low and close together (round); right eyes high and mouth far below, long face (failure example)
-Keep identity, outfit and framing identical across panels; change only what is described.
+Layout: three panels side by side, each a LARGE CHIBI HEAD (super-deformed, very round head) with a tiny body below.
+Character: Sia (adult intern in her twenties, long straight jet-black hair, no headdress, gray eyes), charcoal-black maid dress with long white frilled apron. Chibi deformation of an ADULT character.
+Panel 1: eyes and mouth placed at the middle of the round head.
+Panel 2: eyes and mouth placed LOW on the head, close together, a big forehead above (round, soft look).
+Panel 3 (failure example): eyes placed HIGH and the small mouth FAR below near the chin, making the chibi face look long.
+Do NOT draw normal-proportion faces.
 Plain off-white studio background, soft even front light.
 Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall unless a chibi deformation is requested), correct hands with five fingers, no school uniform, not resembling any real person or famous anime character.
 ```

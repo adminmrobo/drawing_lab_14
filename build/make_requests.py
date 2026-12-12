@@ -148,6 +148,13 @@ for key, no, part, alt, ratio, lay, panels, style, bg in MAKE_SPEC + DRILL_SPEC:
     chars = sorted({c for c, _ in panels})
     face_img(key, no, part, alt, ratio, lay, panels, chars, style, bg or "Plain off-white studio background, soft even front light.")
 
+# ---------------- 1차 검수 뒤 더 세게 고쳐 쓴 본문 프롬프트(make_redo.py가 만든 redo_prompts.json)
+_rp = os.path.join(os.path.dirname(__file__), "redo_prompts.json")
+if os.path.exists(_rp):
+    import json as _json
+    for _k, _v in _json.load(open(_rp)).items():
+        PROMPTS[_k] = PROMPTS[_k][:4] + (_v,) + PROMPTS[_k][5:]
+
 # ---------------- 대화(요청문 파일) 묶기
 GROUPS = []
 def group(name, keys, size=6):

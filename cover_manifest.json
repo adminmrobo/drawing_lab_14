@@ -7,86 +7,87 @@
    "page": "index.html",
    "part": "목차 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_01": {
    "file": "cover_01.webp",
    "page": "01_hand.html",
    "part": "1부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_02": {
    "file": "cover_02.webp",
    "page": "02_foot.html",
    "part": "2부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_03": {
    "file": "cover_03.webp",
    "page": "03_limb.html",
    "part": "3부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_04": {
    "file": "cover_04.webp",
    "page": "04_ratio.html",
    "part": "4부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_05": {
    "file": "cover_05.webp",
    "page": "05_atari.html",
    "part": "5부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_06": {
    "file": "cover_06.webp",
    "page": "06_pose.html",
    "part": "6부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_07": {
    "file": "cover_07.webp",
    "page": "07_camera.html",
    "part": "7부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_08": {
    "file": "cover_08.webp",
    "page": "08_cloth.html",
    "part": "8부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_09": {
    "file": "cover_09.webp",
    "page": "09_body_ai.html",
    "part": "9부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_10": {
    "file": "cover_10.webp",
    "page": "10_failure_lab.html",
    "part": "10부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   },
   "cover_11": {
    "file": "cover_11.webp",
    "page": "practice/index.html",
    "part": "11부 표지",
    "style": "pixel",
-   "status": "pending"
+   "status": "received"
   }
  },
  "total_images": 154,
- "received": 0
+ "received": 92,
+ "received_note": "2026-12-12 1차 92장(표지·본문·고친 그림·직접 만들기). 다시 만들기 20장·Genspark 62장 대기"
 }

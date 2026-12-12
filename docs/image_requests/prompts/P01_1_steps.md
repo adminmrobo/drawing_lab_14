@@ -25,9 +25,10 @@ Content rating: below adult content (no sexual content). No text, no letters, no
 Illustration, wide 16:9.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
 Match the attached reference images exactly (face shape, hair, colors, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described.
-Layout: two panels side by side, same size and same framing, same lighting.
-Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Body and pose: left: open hand from the back with knuckle lines drawn as an arch and fingertips forming a gentle mountain; right: side view of a bent index finger with the joint crease lines meeting near one point
-Keep identity, outfit and framing identical across panels; change only what is described.
+Layout: two LARGE CLOSE-UP panels of ONLY the hand (the hand fills each panel; no full body, only the wrist and sleeve edge visible).
+Character hand: Haru (adult lab assistant in her twenties, long pink hair, EXACTLY TWO round hair buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, blue eyes), lavender hoodie, open white lab coat.
+Left panel: the back of an open right hand, fingers spread slightly; the middle finger is clearly the longest so the fingertips form a gentle mountain shape; three thin pale-pink curved guide lines drawn across the knuckles (base, middle and end joints), each line an arch.
+Right panel: side view of the index finger bent at all three joints; three short pale-pink lines along the inner creases point toward one shared spot inside the palm.
 Plain off-white studio background, soft even front light.
 Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall unless a chibi deformation is requested), correct hands with five fingers, no school uniform, not resembling any real person or famous anime character.
 ```
@@ -40,9 +41,12 @@ Content rating: below adult content (no sexual content). No text, no letters, no
 Illustration, wide 16:9.
 Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
 Match the attached reference images exactly (face shape, hair, colors, accessories). All characters are adults in their twenties (the Professor is an adult man in his thirties); modest outfits exactly as described.
-Layout: three close-up panels of hands side by side, same size, plain background.
-Character: Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat. Body and pose: left: stiff fist with knuckles in a straight line (failure example); middle: soft fist with the thumb outside; right: firm fist with the thumb wrapped over the index finger
-Keep identity, outfit and framing identical across panels; change only what is described.
+Layout: three LARGE CLOSE-UP panels of ONLY the right fist and wrist, same angle, the fist fills each panel.
+Character hand: Haru (adult lab assistant in her twenties, long pink hair, EXACTLY TWO round hair buns on top, EXACTLY ONE thick navy streak down the CENTER of the bangs, blue eyes), lavender hoodie, open white lab coat.
+Panel 1 (stiff, failure example): fist with all four knuckles in a perfectly straight row like a toy hand, thumb pointing straight up.
+Panel 2 (soft): relaxed loose fist, knuckles forming a curve, thumb resting OUTSIDE along the side of the index finger, the little fingertip visible.
+Panel 3 (firm): tight fist, knuckles in a staggered curve, thumb WRAPPED OVER the index and middle fingers.
+Make the three thumbs clearly different.
 Plain off-white studio background, soft even front light.
 Content rating: below adult content (no sexual content). No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, no lingerie, not childlike, adult proportions (about 7 heads tall unless a chibi deformation is requested), correct hands with five fingers, no school uniform, not resembling any real person or famous anime character.
 ```
