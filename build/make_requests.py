@@ -225,5 +225,58 @@ def write():
                             used.add(a); z.write(os.path.join(D, a), a)
     print("requests", n, "images in", len(GROUPS), "conversations")
 
+def write_genspark62():
+    """로컬 대신 Genspark로 만들 62장(연습 과제 54 + 실패 8)만 담은 꾸러미. 실패 그림은 고친 그림과 나눠 대화 둘로 묶는다."""
+    import zipfile
+    fails = [f["key"] for f in FAILS]
+    parts = [("P10_failonly_A", fails[:4]), ("P10_failonly_B", fails[4:])]
+    files = []
+    for g, keys in parts:
+        att = []
+        for k in keys:
+            for c in WHO_OF[k]:
+                for r in REFS[c]:
+                    if r not in att:
+                        att.append(r)
+        out = [f"# {g} — Genspark 대화 하나(의도적 실패 그림 4장)\n", "첨부할 참고 그림: " + ", ".join("refs/" + a for a in att) + "\n",
+               "요령: 그림마다 프롬프트 전체를 붙여 넣습니다. 일부러 틀린 그림입니다. 도구가 실수를 고쳐 그려 실패가 나오지 않으면 그대로 받아 두세요(페이지에 '결과는 매번 다르다' 사례로 적습니다). 한 번 더 새 대화에서 시도해 보는 것까지만 권합니다.\n"]
+        for i, k in enumerate(keys, 1):
+            fn, page, part, alt, pr, st = PROMPTS[k]
+            out.append(f"\n## {i}. {fn}\n- 쓰는 곳: {page} · {part}\n- 그림 설명: {alt}\n\n```\n{pr}\n```\n")
+        path = os.path.join(D, "prompts", g + ".md"); open(path, "w").write("".join(out)); files.append((g, att))
+    drills = [(g, ATTACH_OF[g]) for g, _ in GROUPS if "_drill" in g]
+    n = sum(1 for k in PROMPTS if k.startswith("d")) + len(fails)
+    readme = f"""# 구조 먼저 그리기 연구실 14 · 몸 부품 편 — Genspark 꾸러미 62장(연습 과제 54 + 실패 8)
+
+로컬 Qwen 대신 Genspark로 만드는 62장입니다. 나머지 92장은 GPT 이미지 API 꾸러미로 만듭니다.
+
+- `prompts/` 의 파일 하나 = Genspark 대화 하나. 연습 과제 9개(대화마다 6장), 실패 그림 2개(대화마다 4장), 모두 11개 대화.
+- 파일 맨 위의 참고 그림(`refs/`)을 첨부하고, 그림마다 프롬프트 **전체**를 붙여 넣습니다.
+- 연습 과제의 b 그림(★새 대화)은 같은 참고 그림을 첨부한 **새 대화**에서 만듭니다. 같은 대화에서 만들면 a를 따라 그려 차이가 약해집니다.
+- 실패 그림은 일부러 틀린 그림입니다. 고쳐져 나와도 그대로 받아 두세요.
+- 크레딧: Plus·Pro의 기본(크레딧 없음) 모델과 기본 화질로 만듭니다. Extra High·Max·4K·프리미엄 모델은 크레딧이 들므로 고르지 않습니다. 보내기 전 입력창의 Credits 표시가 0인지 확인하세요. 크레딧 없이 만드는 장수에는 5시간 한도가 있으니, 한도에 걸리면 쉬었다가 이어서 만드세요.
+- 받은 그림은 `checklist.csv`의 '저장 이름' 그대로(WebP 또는 PNG) 보내 주세요. 연습 과제는 세로(600×900)로 맞춰 넣습니다.
+- 수위: 공통 수위 기준(19세 성인물 미만). 모든 인물은 20대 이상 성인, 꼬마는 성인 캐릭터의 축소 디자인. 노출·속옷·교복·무기 없음. 실패 8번(어려 보이는 하루)도 일상복으로만.
+"""
+    zp = os.path.join(ROOT, "docs", f"{TITLE}_Genspark작업_62장.zip")
+    with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("README.md", readme)
+        rows = [r for r in csv.reader(open(os.path.join(D, "checklist.csv"))) ]
+        keep = [rows[0]] + [r for r in rows[1:] if r[0].startswith("d") or "_fail." in r[0]]
+        import io; buf = io.StringIO(); csv.writer(buf).writerows(keep); z.writestr("checklist.csv", buf.getvalue())
+        used = set()
+        for g, att in drills:
+            z.write(os.path.join(D, "prompts", g + ".md"), "prompts/" + g + ".md")
+            for a in att.split(", "):
+                if a.startswith("refs/") and a not in used:
+                    used.add(a); z.write(os.path.join(D, a), a)
+        for g, att in files:
+            z.write(os.path.join(D, "prompts", g + ".md"), "prompts/" + g + ".md")
+            for a in att:
+                if "refs/" + a not in used:
+                    used.add("refs/" + a); z.write(os.path.join(D, "refs", a), "refs/" + a)
+    print("genspark62", len(keep) - 1, "images,", len(drills) + len(files), "conversations")
+
 if __name__ == "__main__":
     write()
+    write_genspark62()
