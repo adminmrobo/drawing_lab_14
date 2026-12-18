@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "ja", "auto": true, "key": "drawing_lab_14_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>構造からまず描く 研究室14・身体の部品編 第11部 — 実践演習場</title>
+<meta name="description" content="比率組立台（目標の体型に合わせる）、ポーズ鑑定台（シルエットを見てポーズを当てる）、身体の文工房（AIの六つの断片の文）、診断デスク（失敗の原因を当てる）の四つの台を直接操作しながら、第1〜10部を一緒に練習します。印刷用の空の部品シート12枚もあります。">
+<meta property="og:type" content="article"><meta property="og:title" content="構造からまず描く 研究室14・身体の部品編 第11部 — 実践演習場"><meta property="og:description" content="比率組立台（目標の体型に合わせる）、ポーズ鑑定台（シルエットを見てポーズを当てる）、身体の文工房（AIの六つの断片の文）、診断デスク（失敗の原因を当てる）の四つの台を直接操作しながら、第1〜10部を一緒に練習します。印刷用の空の部品シート12枚もあります。">
+<meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_14/assets/og/og_11.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_14/practice/index.html"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Ahn Sangsun">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/lab.css">
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
+<style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
+<body data-root="../">
+<div id="prog"></div>
+<nav class="top"><div class="row"><a class="logo" href="../index.html">構造からまず描く <i>· 身体の部品編</i></a><div class="links"><a href="#assemble">比率組立台</a><a href="#guess">ポーズ鑑定台</a><a href="#workshop">工房</a><a href="#desk">診断デスク</a><a href="#wrap">まとめ</a><a href="sheet.html">空の部品シート</a></div></div></nav>
+<div class="cover"><div class="frame" data-img="cover_11"><img class="art" src="../assets/img/cover_11.webp" alt="部品工房の練習台・実践演習場" width="1600" height="900" fetchpriority="high" decoding="async"></div></div>
+<header class="hero"><div class="wrap"><span class="kicker">第11部・最終章</span><h1>実践演習場</h1>
+<p class="lead">四つの台を直接運営します。<span style="color:var(--green)">緑の操作盤</span>は与えられた目標、<span style="color:var(--blue)">青の操作盤</span>は自分の決定です。ミッションは直接操作しないと判定されません。終わったら<a href="sheet.html">空の部品シート12枚</a>に自分のキャラクターの身体の部品を整理してみてください。</p>
+<p class="byline">文 · Ahn Sangsun（株式会社M-Robo 代表） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-12-12 · v1.0</p></div></header>
+<section id="practice"><div class="wrap">
+<div class="tabs" role="tablist"><button type="button" data-t="assemble">比率組立台</button><button type="button" data-t="guess">ポーズ鑑定台</button><button type="button" data-t="workshop">身体の文工房</button><button type="button" data-t="desk">診断デスク</button></div>
+<div class="scene" id="assemble"><h2>比率組立台 — 目標の体型に合わせる</h2><div class="box"><b>状況</b> — 目標の体型が与えられます。身長・肩・腰・股の位置・節の比率を動かし、評価団が目標の体型として読めるようにします。左は自分の組み立て（緑の線 = 頭の高さ、橙の点線 = 股）、右は目標の見本です。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 目標 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>目標 <select name="target"><option value="adult" selected>7頭身の成人（セナ）</option><option value="male">博士の体型（成人男性）</option><option value="neutral">6.5頭身の中性的なシルエット（ハル）</option><option value="chibi">2.5頭身のちびキャラ（モア、成人キャラの縮小）</option></select></label></div><div class="ctrl ctl-me"><label>頭身 <input type="range" name="heads" min="2" max="8.5" step="0.5" value="5"></label><label>肩幅（頭） <input type="range" name="sh" min="1" max="2.4" step="0.05" value="1.8"></label><label>腰幅（頭） <input type="range" name="hip" min="1" max="1.8" step="0.05" value="1.3"></label><label>股の高さ（上 0 → 下 1） <input type="range" name="crot" min="0.35" max="0.65" step="0.01" value="0.58"></label><label>上の節 ÷ 下の節 <input type="range" name="seg" min="0.7" max="1.4" step="0.05" value="1.3"></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>7頭身の成人に合わせる — 股を中央に、肩 ÷ 腰 1.1 以下</li><li>博士の体型に合わせる — 肩 ÷ 腰 1.4 以上</li><li>目標の四つをすべて一度ずつ合わせる</li></ol></div>
+<p class="muted">学んだ所を見直す：<a href="../01_hand.html#s1">第1部 第1段階 ミトン</a> · <a href="../03_limb.html#s1">第3部 第1段階 同じ節</a> · <a href="../04_ratio.html#s1">第4部 第1段階 身長</a> · <a href="../04_ratio.html#s2">第4部 第2段階 肩 ÷ 腰</a> · <a href="../04_ratio.html#s3">第4部 第3段階 ちびキャラ</a></p></div>
+<div class="scene" id="guess"><h2>ポーズ鑑定台 — シルエットを見てポーズを当てる</h2><div class="box"><b>状況</b> — シルエットの人形がランダムなポーズを取ります。ポーズの名前を一つ選んでください。軸、肩のラインと腰のライン、手足の向き、力の入り方を順に見ます。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 目標 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><span class="hint">環境：ポーズは八種類の中からランダムに出ます。</span></div><div class="ctrl ctl-me"><div class="gopts" style="width:100%"></div></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>3問連続で当てる</li><li>ポーズを六種類以上当てる</li><li>間違えずに5問当てる</li></ol></div>
+<p class="muted">学んだ所を見直す：<a href="../05_atari.html#s3">第5部 第3段階 肩の上がり</a> · <a href="../06_pose.html#s1">第6部 第1段階 S字の軸</a> · <a href="../06_pose.html#s2">第6部 第2段階 コントラポスト</a> · <a href="../06_pose.html#s3">第6部 第3段階 外と内</a></p></div>
+<div class="scene" id="workshop"><h2>身体の文工房 — 六つの断片の文を組み立てる</h2><div class="box"><b>状況</b> — 目標の場面と依頼の状況に合わせて、モアの全身の文を組み立てます。六つの断片（比率・ポーズ・手・足・レンズ・服）と人物を埋め、互いに衝突する断片と、語だけの断片は外します。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 目標 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>目標の場面 <select name="goal"><option value="mug">マグカップを持ったくつろいだモア</option><option value="reach">力強く手を差し出すモア</option></select></label><label>依頼の状況 <select name="job"><option value="key">新しい全身の一枚</option><option value="edit">手だけ直す（部分修正）</option><option value="sheet">ポーズシートをもう一枚</option></select></label></div><div class="ctrl ctl-me"><div class="ow" style="width:100%"></div></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"><div class="promptbox"><b>組み立てた身体の文</b><pre aria-live="polite"></pre><button type="button" class="btn copy">コピーする</button></div></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>点検表 7 / 7 を衝突の警告なしで埋める</li><li>「マグカップを持ったくつろいだモア」の文 — 7頭身・コントラポスト・二本指＋小指の受け・50mm</li><li>「力強く手を差し出すモア」の文 — 7頭身・手を差し出す・平らな手のひら・広角24mm</li></ol></div>
+<p class="muted">学んだ所を見直す：<a href="../09_body_ai.html#s1">第9部 第1段階 六つの断片</a> · <a href="../09_body_ai.html#s2">第9部 第2段階 手の文</a> · <a href="../09_body_ai.html#s3">第9部 第3段階 レンズの語</a> · <a href="../09_body_ai.html#s4">第9部 第4段階 ポーズシート</a></p></div>
+<div class="scene" id="desk"><h2>診断デスク — 原因を当てる</h2><div class="box"><b>状況</b> — 身体の絵の失敗の症状が一つずつ入ってきます。原因を選んでください。順序：① 比率 → ② 関節・部品 → ③ ポーズ・重心 → ④ レンズ・構図 → ⑤ 服・小物・固定値。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 目標 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><span class="hint">環境：症状はランダムに入ってきます。</span></div><div class="ctrl ctl-me"><div style="width:100%"><p class="sym" style="font-weight:600"></p><div class="opts deskopts"></div></div></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>3問連続正解</li><li>8種の原因をすべて一度以上当てる</li><li>間違えずに5問当てる</li></ol></div>
+<p class="muted">学んだ所を見直す：<a href="../10_failure_lab.html#s1">第10部 診断の順序</a> · <a href="../10_failure_lab.html#fails">第10部 失敗8種</a></p></div>
+</div></section>
+<section id="wrap"><div class="wrap"><h2>まとめ — 四つの台を一つにまとめると</h2>
+<div class="box"><p>比率組立台で合わせた身長と幅は、工房の「① 比率」の断片になります。ポーズ鑑定台で見た軸と二本の線は「② ポーズ」の断片になります。診断デスクで間違えた原因は、ほとんどが前の三つのどれかで抜けた断片です。</p>
+<p><b>実際の絵につなげる</b> — ① <a href="sheet.html">空の部品シート12枚</a>に自分のキャラクターの身長・手・足・ポーズを書き込みます。② 身体の文工房で場面ごとに六つの断片の文を組み立て、画像生成AIに入れます。③ 基準の全身をまず確定し、残りのポーズはその絵を添付して一枚ずつ作ります。手が間違えたら手だけを部分修正します。④ 出てきた絵を第10部の診断の順序で点検します。</p>
+<p class="hint">注意：この練習台の基準値（許容範囲、判定の方法）は原理を示すための例です。実際の人の体や道具によって違います。</p></div>
+<div class="next"><a href="../10_failure_lab.html">← 第10部 失敗事例実験室</a><a href="sheet.html">空の部品シート12枚 →</a></div></div></section>
+<section id="kg"><div class="wrap"><h2>知識索引 — このページの語を探す</h2>
+<p class="muted">このページに出てきた概念・方法・たとえ・使い道をまとめました。検索して、「説明を見る」で本文に戻れます。</p><div id="kg-mount"></div></div></section>
+<section id="export"><div class="wrap"><h2>オントロジー・書誌パッケージをダウンロード</h2>
+<p class="muted">知識索引を出典つきのファイルとしてダウンロードします。書誌管理は BibTeX・RIS、オントロジー編集は Turtle、グラフツールは CSV、複数ページの結合は kg.json です。</p><div id="export-mount"></div></div></section>
+<script type="application/json" id="kg-raw">{"version": "1.3", "page": "practice_index", "series": "구조 먼저 그리기 연구실 14 · 몸 부품 편", "nodes": [{"id": "lab:application/practice", "type": "Application", "label": {"ko": "실전 연습장", "en": "Practice simulator", "ja": "実践演習場"}, "page": "practice/index.html", "anchor": "#assemble", "definition": {"ko": "비율 조립대·포즈 감별대·몸 문장 공방·진단 데스크", "ja": "比率組立台・ポーズ鑑定台・身体の文工房・診断デスク"}, "source": "lab:work/structure_first_drawing_14"}], "edges": []}</script>
+<script type="application/ld+json" id="kg-ld">{"@context": {"@vocab": "urn:lab:", "skos": "http://www.w3.org/2004/02/skos/core#", "schema": "https://schema.org/"}, "@graph": [{"@id": "urn:lab:application/practice", "@type": "Application", "skos:prefLabel": [{"@value": "실전 연습장", "@language": "ko"}, {"@value": "Practice simulator", "@language": "en"}], "skos:definition": "비율 조립대·포즈 감별대·몸 문장 공방·진단 데스크", "schema:url": "https://adminmrobo.github.io/drawing_lab_14/practice/index.html#assemble"}]}</script>
+<script type="application/json" id="refs-csl">[{"id": "book_parts", "title": "いいトコどり！人物パーツの描き方 — 2章 手・足(p.48~68)·3章 全身(p.70~84)·4章 ポーズ(p.86~108)·5章 パース(p.110~120)·6章 小物やパーツ(p.122~141)", "author": "KawaiiSensei", "year": 2023, "note": "マイナビ出版. 손·발·전신 비율·밑그림·포즈·렌즈·구도·옷 주름·소품의 원리만 참고. 그림·문장·도식·구성은 옮기지 않음. 1장 얼굴은 04 디테일 편에서 다룸."}, {"id": "loomis_1943", "title": "Figure Drawing for All It's Worth", "author": "Andrew Loomis", "year": 1943, "note": "Viking Press — 머리 단위 비율, 마네킹 밑그림, 몸의 축"}, {"id": "hampton_2009", "title": "Figure Drawing: Design and Invention", "author": "Michael Hampton", "year": 2009, "note": "제스처와 덩어리, 근육의 리듬"}, {"id": "bridgman_1952", "title": "Constructive Anatomy", "author": "George B. Bridgman", "year": 1952, "note": "Sterling — 덩어리로 보는 해부, 손·발의 구조"}, {"id": "hogarth_1988", "title": "Drawing Dynamic Hands", "author": "Burne Hogarth", "year": 1988, "note": "Watson-Guptill — 손의 덩어리와 관절의 곡선"}, {"id": "kapandji_2007", "title": "The Physiology of the Joints", "author": "I. A. Kapandji", "year": 2007, "note": "Churchill Livingstone — 관절의 가동 범위(어깨·엉덩관절)"}, {"id": "hecht_2017", "title": "Optics (5th ed.)", "author": "Eugene Hecht", "year": 2017, "note": "Pearson — 초점거리와 화각, 원근의 크기 비"}, {"id": "rombach_2022_ldm", "title": "High-Resolution Image Synthesis with Latent Diffusion Models", "author": "Robin Rombach et al.", "year": 2022, "note": "CVPR 2022. arXiv:2112.10752 — 글 지시로 그림을 만드는 확산 모델(부분 수정 포함)"}, {"id": "lugmayr_2022_repaint", "title": "RePaint: Inpainting using Denoising Diffusion Probabilistic Models", "author": "Andreas Lugmayr et al.", "year": 2022, "note": "CVPR 2022. arXiv:2201.09865 — 칠한 영역(손·발)만 다시 그리는 방식"}, {"id": "zhang_2023_controlnet", "title": "Adding Conditional Control to Text-to-Image Diffusion Models", "author": "Lvmin Zhang et al.", "year": 2023, "note": "ICCV 2023. arXiv:2302.05543 — 포즈 밑그림으로 그림의 자세를 지정하는 방식"}, {"id": "prev_04", "title": "구조 먼저 그리기 연구실 04 · 디테일 편", "author": "안상선", "year": 2026, "note": "같은 책 1장(얼굴)을 다룬 편. https://adminmrobo.github.io/drawing_lab_04/"}, {"id": "prev_12", "title": "구조 먼저 그리기 연구실 12 · 작화선생 교실", "author": "안상선", "year": 2026, "note": "인체 비율을 처음 다룬 편. https://adminmrobo.github.io/drawing_lab_12/"}, {"id": "prev_cloth", "title": "구조 먼저 그리기 연구실 01 · 옷장 편", "author": "안상선", "year": 2026, "note": "옷 주름과 그림자를 깊게 다룬 편. https://adminmrobo.github.io/structure_first_drawing_lab_01/"}]</script>
+<script type="application/json" id="page-meta">{"title": "practice_index", "series": "構造からまず描く 研究室14・身体の部品編", "creator": [{"name": "안상선", "role": "author", "affiliation": "(주)M-Robo"}], "date": "2026-12-12", "version": "v1.0", "license": "캐릭터·그림 무단 사용 금지", "series_ko": "구조 먼저 그리기 연구실 14 · 몸 부품 편", "language": ["ja"], "translationOf": "index.html"}</script>
+<footer><div class="wrap">
+<h3>出典・参考</h3>
+<div class="tbl"><table><thead><tr><th>#</th><th>資料</th><th>どこで使ったか</th></tr></thead><tbody><tr><td>[1]</td><td>KawaiiSensei (2023). いいトコどり！人物パーツの描き方 — 2章 手・足(p.48~68)·3章 全身(p.70~84)·4章 ポーズ(p.86~108)·5章 パース(p.110~120)·6章 小物やパーツ(p.122~141)</td><td>マイナビ出版。手・足・全身の比率・下描き・ポーズ・レンズ・構図・服のしわ・小物の原理のみ参考。絵・文章・図式・構成は写していない。1章の顔は 04 ディテール編で扱う。</td></tr><tr><td>[2]</td><td>Andrew Loomis (1943). Figure Drawing for All It&#x27;s Worth</td><td>Viking Press — 頭の単位の比率、マネキンの下描き、体の軸</td></tr><tr><td>[3]</td><td>Michael Hampton (2009). Figure Drawing: Design and Invention</td><td>ジェスチャーと塊、筋肉のリズム</td></tr><tr><td>[4]</td><td>George B. Bridgman (1952). Constructive Anatomy</td><td>Sterling — 塊で見る解剖、手・足の構造</td></tr><tr><td>[5]</td><td>Burne Hogarth (1988). Drawing Dynamic Hands</td><td>Watson-Guptill — 手の塊と関節の曲線</td></tr><tr><td>[6]</td><td>I. A. Kapandji (2007). The Physiology of the Joints</td><td>Churchill Livingstone — 関節の可動域(肩・股関節)</td></tr><tr><td>[7]</td><td>Eugene Hecht (2017). Optics (5th ed.)</td><td>Pearson — 焦点距離と画角、遠近の大きさの比</td></tr><tr><td>[8]</td><td>Robin Rombach et al. (2022). High-Resolution Image Synthesis with Latent Diffusion Models</td><td>CVPR 2022. arXiv:2112.10752 — 文章の指示で絵を作る拡散モデル(部分修正を含む)</td></tr><tr><td>[9]</td><td>Andreas Lugmayr et al. (2022). RePaint: Inpainting using Denoising Diffusion Probabilistic Models</td><td>CVPR 2022. arXiv:2201.09865 — 塗った領域(手・足)だけを描き直す方式</td></tr><tr><td>[10]</td><td>Lvmin Zhang et al. (2023). Adding Conditional Control to Text-to-Image Diffusion Models</td><td>ICCV 2023. arXiv:2302.05543 — ポーズの下描きで絵の姿勢を指定する方式</td></tr><tr><td>[11]</td><td>安相善 (2026). 構造から描く研究室 04 · ディテール編</td><td>同じ本の1章(顔)を扱った編。https://adminmrobo.github.io/drawing_lab_04/</td></tr><tr><td>[12]</td><td>安相善 (2026). 構造から描く研究室 12 · 作画先生の教室</td><td>人体の比率を最初に扱った編。https://adminmrobo.github.io/drawing_lab_12/</td></tr><tr><td>[13]</td><td>安相善 (2026). 構造から描く研究室 01 · 服の棚編</td><td>服のしわと影を深く扱った編。https://adminmrobo.github.io/structure_first_drawing_lab_01/</td></tr></tbody></table></div>
+<h3>例示値・説明用の数字</h3>
+<p>指 ÷ 手のひらの自然な範囲(0.85~1.05)と親指の節(2 : 1 : 1)、接地率の重み(0.04・0.2)、筋肉の塊の式(0.8・0.1)、男女のシルエットの境界(1.1・1.4)、子どものポーズの点数、下描きの診断点数と前後が読める度合い、肩のすくみ(0.25頭)、脚の膝・上体の式(70°・100°、1.2・0.6)、レンズ模型の距離(35mmで1.2m)と頭の長さ(0.23m)、躍動感・柔らかさの点数、手が合う確率の式、一枚が合う確率(0.5~0.99)、成人に読める点数、評価団の点数は、すべて原理を示すための例示値です。実際の人の体・作品・道具ごとに異なります。</p>
+<p>登場人物はすべて成人の研究員です(ハル・シア・モアは20代、博士は成人男性)。キャラクターの年齢は見た目ではなく設定で決め、子ども(デフォルメ)は成人キャラクターを縮めたデザインです。絵の表現の範囲はこのプロジェクトの共通基準(19歳未満の成人向けでないこと)に従い、設定の年齢を変える場面(アバボットのタイムマシン)で、その年齢に設定されたキャラクターには日常の服と日常のポーズだけを使います。他の作品のキャラクターに似た絵は作りません。</p>
+<p>キャラクターの名前・設定・絵は著作権者の安相善の許可なく使用できません。キャラクターの絵: <a href="https://github.com/adminmrobo/fruitfly-lab-expressions">fruitfly-lab-expressions</a>.</p>
+<p>文 · Ahn Sangsun（株式会社M-Robo 代表） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-12-12 · v1.0</p>
+<p><a href="../index.html">目次</a> · <a href="../01_hand.html">第1部</a> · <a href="../02_foot.html">第2部</a> · <a href="../03_limb.html">第3部</a> · <a href="../04_ratio.html">第4部</a> · <a href="../05_atari.html">第5部</a> · <a href="../06_pose.html">第6部</a> · <a href="../07_camera.html">第7部</a> · <a href="../08_cloth.html">第8部</a> · <a href="../09_body_ai.html">第9部</a> · <a href="../10_failure_lab.html">第10部</a> · <a href="../practice/index.html">第11部 実践演習場</a> · <a href="../practice/sheet.html">空の部品シート12枚</a> · <a href="https://github.com/adminmrobo/drawing_lab_14">リポジトリ</a></p>
+</div></footer>
+<script src="../assets/panels.js"></script>
+</body></html>
