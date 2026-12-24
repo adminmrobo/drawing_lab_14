@@ -468,3 +468,6 @@ python3 build/check_missions.py   # 연습장 미션 판정 (로컬 서버 8765)
 ```
 
 154 bức tranh (bìa 12 · nội dung 36 · tự làm 36 · bài tập 54 · thất bại và bản sửa 16) được tạo bằng Genspark và đặt vào `assets/img/{tên}.webp`. Khi chưa có tranh, sẽ hiện ô 'Đang chuẩn bị tranh'; trang và thí nghiệm vẫn hoạt động không cần tranh.
+
+## 구조 분해 페이지
+완성 그림 6장을 구조로 분해해 겹쳐 보고, 프롬프트로 옮겨 다시 만드는 페이지: `structure.html` (`python3 build/structure_page.py`로 생성, `build.py`를 다시 돌린 뒤에는 이 파일도 다시 실행)
