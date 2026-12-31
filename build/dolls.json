@@ -52,7 +52,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A crouching body split into parts. Compare the lengths of the upper and lower limb segments.",
+    "Change the pose to \"Standing at ease\" and check that the segments are the same length bent and straight."
+   ],
+   "zh": [
+    "蹲姿身体拆成部件。比较上下两段的长度。",
+    "把姿势换成“放松站立”，确认弯曲和伸直时各段长度是否相同。"
+   ],
+   "ja": [
+    "しゃがんだ体をパーツに分けた姿です。上下の節の長さを比べてください。",
+    "ポーズを「楽に立つ」に変えて、曲げたときと伸ばしたときで節の長さが同じか確かめてください。"
+   ],
+   "uz": [
+    "Choʻkkalagan tana qismlarga ajratilgan. Yuqori va pastki boʻgʻinlar uzunligini solishtiring.",
+    "Pozani «Erkin turish»ga oʻzgartirib, bukilgan va toʻgʻri holatda boʻgʻinlar uzunligi bir xilmi, tekshiring."
+   ],
+   "ru": [
+    "Тело на корточках, разбитое на части. Сравните длину верхних и нижних сегментов.",
+    "Смените позу на «Свободная стойка» и проверьте, одинакова ли длина сегментов в сгибе и прямо."
+   ],
+   "vi": [
+    "Thân ngồi xổm chia thành từng phần. So sánh độ dài đoạn trên và đoạn dưới của tay chân.",
+    "Đổi tư thế sang \"Đứng thoải mái\" và kiểm tra độ dài các đoạn khi gập và khi duỗi có bằng nhau không."
+   ]
+  }
  },
  "04_ratio.html": {
   "see": "앞에서 본 몸의 비율입니다. 몸의 가운데는 가랑이 높이입니다.",
@@ -107,7 +133,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Body proportions from the front. The middle of the body is at crotch height.",
+    "Open X1 and X2 in turn and compare the width of the shoulders and pelvis."
+   ],
+   "zh": [
+    "正面的身体比例。身体的中点在胯部高度。",
+    "轮流打开 X1 和 X2，比较肩宽和骨盆宽度。"
+   ],
+   "ja": [
+    "前から見た体の比率です。体の真ん中は股の高さです。",
+    "X1とX2を交互に開き、肩と骨盤の幅を比べてください。"
+   ],
+   "uz": [
+    "Old tomondan tana nisbati. Tananing oʻrtasi chov balandligida.",
+    "X1 va X2 ni navbat bilan ochib, yelka va tos kengligini solishtiring."
+   ],
+   "ru": [
+    "Пропорции тела спереди. Середина тела — на уровне паха.",
+    "Откройте по очереди X1 и X2 и сравните ширину плеч и таза."
+   ],
+   "vi": [
+    "Tỉ lệ cơ thể nhìn từ trước. Điểm giữa cơ thể nằm ở ngang háng.",
+    "Mở lần lượt X1 và X2, so sánh bề rộng vai và hông."
+   ]
+  }
  },
  "05_atari.html": {
   "see": "두 팔을 높이 든 밑그림입니다. 팔을 들면 어깨 덩어리도 함께 올라갑니다.",
@@ -162,7 +214,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A base drawing with both arms raised. When the arms go up, the shoulder blocks rise too.",
+    "Change the pose to \"Standing at ease\" and see the difference in shoulder height."
+   ],
+   "zh": [
+    "双臂高举的底稿。手臂抬起时，肩部体块也一起上升。",
+    "把姿势换成“放松站立”，看肩膀高度的差别。"
+   ],
+   "ja": [
+    "両腕を高く上げた下絵です。腕を上げると肩のかたまりも一緒に上がります。",
+    "ポーズを「楽に立つ」に変えて、肩の高さの違いを見てください。"
+   ],
+   "uz": [
+    "Ikki qoʻl baland koʻtarilgan asos chizma. Qoʻl koʻtarilsa, yelka boʻlagi ham koʻtariladi.",
+    "Pozani «Erkin turish»ga oʻzgartirib, yelka balandligi farqini koʻring."
+   ],
+   "ru": [
+    "Основа с поднятыми руками. Вместе с руками поднимаются и плечи.",
+    "Смените позу на «Свободная стойка» и посмотрите на разницу в высоте плеч."
+   ],
+   "vi": [
+    "Bản dựng hình giơ cao hai tay. Khi giơ tay, khối vai cũng nâng theo.",
+    "Đổi tư thế sang \"Đứng thoải mái\" và xem độ cao vai khác nhau thế nào."
+   ]
+  }
  },
  "06_pose.html": {
   "see": "S자로 휜 몸의 윤곽입니다. 멈춘 그림인데도 움직임이 느껴집니다.",
@@ -217,7 +295,33 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "The outline of an S-shaped body. The image is still, yet it feels like movement.",
+    "Change the pose to \"Quiet standing\" and compare the feeling when the axis is straight."
+   ],
+   "zh": [
+    "弯成 S 形的身体轮廓。虽是静止的图，却有动感。",
+    "把姿势换成“静静站立”，与轴线笔直时的感觉比较。"
+   ],
+   "ja": [
+    "S字に曲がった体の輪郭です。止まった絵なのに動きを感じます。",
+    "ポーズを「静かに立つ」に変えて、軸がまっすぐなときの感じと比べてください。"
+   ],
+   "uz": [
+    "S shaklida egilgan tana konturi. Rasm qotib tursa ham harakat seziladi.",
+    "Pozani «Sokin turish»ga oʻzgartirib, oʻq toʻgʻri boʻlgandagi his bilan solishtiring."
+   ],
+   "ru": [
+    "Контур тела, изогнутого буквой S. Картинка неподвижна, но движение чувствуется.",
+    "Смените позу на «Спокойная стойка» и сравните ощущение, когда ось прямая."
+   ],
+   "vi": [
+    "Đường viền cơ thể cong chữ S. Hình tĩnh mà vẫn thấy chuyển động.",
+    "Đổi tư thế sang \"Đứng lặng\" và so với cảm giác khi trục thẳng."
+   ]
+  }
  },
  "07_camera.html": {
   "see": "카메라를 아주 가까이 둔 모습입니다. 앞으로 내민 손이 크게 보입니다.",
@@ -272,7 +376,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "The camera is very close. The hand held forward looks large.",
+    "Increase \"Distance\" to 5. Front and back flatten, as in a telephoto shot."
+   ],
+   "zh": [
+    "镜头非常近。伸向前的手显得很大。",
+    "把“距离”增加到 5。前后变得扁平，像用长焦拍摄。"
+   ],
+   "ja": [
+    "カメラをとても近くに置いた姿です。前へ出した手が大きく見えます。",
+    "「距離」を5まで伸ばしてください。望遠で撮ったように前後が平らになります。"
+   ],
+   "uz": [
+    "Kamera juda yaqin. Oldinga choʻzilgan qoʻl katta koʻrinadi.",
+    "«Masofa»ni 5 gacha oshiring. Teleobyektivda olingandek old-orqa yassilashadi."
+   ],
+   "ru": [
+    "Камера очень близко. Вытянутая вперёд рука кажется большой.",
+    "Увеличьте «Расстояние» до 5. Глубина сплющится, как при съёмке телеобъективом."
+   ],
+   "vi": [
+    "Máy quay đặt rất gần. Bàn tay đưa ra trước trông to.",
+    "Tăng \"Khoảng cách\" lên 5. Trước sau phẳng lại như chụp bằng ống kính tele."
+   ]
+  }
  },
  "08_cloth.html": {
   "see": "한 발로 도는 몸의 옷입니다. 붉은 곳은 옷이 몸에 닿아 걸리는 곳입니다.",
@@ -327,6 +457,32 @@
     "w": 270,
     "h": 360
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "Clothes on a body spinning on one foot. Red marks where cloth catches on the body.",
+    "Change the full outfit in the Clothes panel and see how skirts and trousers touch in different places."
+   ],
+   "zh": [
+    "单脚旋转的身体上的衣服。红色是衣服贴身挂住的地方。",
+    "在服装面板换一整套，看裙子和裤子贴身处有何不同。"
+   ],
+   "ja": [
+    "片足で回る体の服です。赤い所は服が体に触れて掛かる所です。",
+    "服の操作パネルで一式を変え、スカートとズボンで触れる所がどう違うか見てください。"
+   ],
+   "uz": [
+    "Bir oyoqda aylanayotgan tanadagi kiyim. Qizil joylarda mato tanaga tegib ilinadi.",
+    "Kiyim panelida toʻliq kiyimni almashtirib, yubka va shim tegadigan joylar farqini koʻring."
+   ],
+   "ru": [
+    "Одежда на теле, вращающемся на одной ноге. Красным отмечено, где ткань держится на теле.",
+    "Смените весь наряд на панели одежды и посмотрите, чем отличаются касания у юбки и брюк."
+   ],
+   "vi": [
+    "Trang phục trên cơ thể đang xoay một chân. Chỗ đỏ là nơi vải chạm và mắc vào người.",
+    "Đổi cả bộ trong bảng trang phục và xem chỗ chạm của váy và quần khác nhau thế nào."
+   ]
+  }
  }
 }
